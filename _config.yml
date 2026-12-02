@@ -99,6 +99,40 @@ include:
   - _pages
   - files
 
+exclude:
+  - .asset-cache
+  - .bundle
+  - .devcontainer
+  - .github
+  - .jekyll-assets-cache
+  - .sass-cache
+  - AGENTS.md
+  - Capfile
+  - CHANGELOG
+  - Dockerfile
+  - Gemfile
+  - Gemfile.lock
+  - Gruntfile.js
+  - LICENSE
+  - README.md
+  - Rakefile
+  - config
+  - docker-compose.yaml
+  - gulpfile.js
+  - local
+  - log
+  - markdown_generator
+  - node_modules
+  - package.json
+  - package-lock.json
+  - scripts
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - talkmap_out.ipynb
+  - tmp
+  - vendor
+
 keep_files:
   - .git
   - .svn
