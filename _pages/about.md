@@ -17,15 +17,15 @@ I am Junteng Liu, a first-year Ph.D. candidate in Computer Science at the Hong K
 
 ## Academic Background
 
-- **Ph.D. in Computer Science** (2024–Present), Hong Kong University of Science and Technology (HKUST). Advised by Professor Junxian He.
-- **B.Eng.** (2020–2024), Shanghai Jiao Tong University (SJTU). Graduated in June 2024. Previously advised by Professor Junxian He.
+- **Ph.D. in Computer Science** (2024-Present), Hong Kong University of Science and Technology (HKUST). Advised by Professor Junxian He.
+- **B.Eng.** (2020-2024), Shanghai Jiao Tong University (SJTU). Graduated in June 2024. Previously advised by Professor Junxian He.
 - **Zhiyuan Honor Scholarship**, Shanghai Jiao Tong University.
 
 ## Research Experience
 
-- **Research Intern**, MINIMAX (February 2025 – Present)
-- **Research Intern**, Tencent WXG (June 2024 – September 2024). Advised by Zifei Shan.
-- **Research Intern**, Shanghai AI Lab (June 2023 – December 2023). Advised by Prof. Yu Cheng.
+- **Research Intern**, MINIMAX (February 2025 - Present)
+- **Research Intern**, Tencent WXG (June 2024 - September 2024). Advised by Zifei Shan.
+- **Research Intern**, Shanghai AI Lab (June 2023 - December 2023). Advised by Prof. Yu Cheng.
 
 ## Skills
 
